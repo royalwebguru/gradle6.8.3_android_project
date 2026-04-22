@@ -1,0 +1,25 @@
+pluginManagement {
+    repositories {
+        gradlePluginPortal()
+//        google()
+//        mavenCentral()
+//        maven { url 'https://jitpack.io' }
+        maven {
+            url = uri("E:/repository")
+            metadataSources { artifact() }
+        }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.PREFER_SETTINGS)
+    repositories {
+//        google()
+//        mavenCentral()
+        maven {
+            url = uri("E:/repository")
+            metadataSources { artifact() }
+        }
+    }
+}
+rootProject.name = "Tinker Offline"
+include ':app'

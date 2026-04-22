@@ -1,0 +1,25 @@
+
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+        jcenter()
+        maven {
+            url = uri("file:///E:/repository")
+        }
+
+        flatDir {
+            dirs 'E:/repository/libs'
+        }
+    }
+    dependencies {
+        classpath 'com.android.tools.build:gradle:3.4.1'
+//        classpath "com.github.dcendents:android-maven-gradle-plugin:1.4.1"
+//        classpath name: 'tinker-patch-gradle-plugin-1.9.14.20'
+    }
+}
+
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}
